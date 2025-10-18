@@ -1,0 +1,23 @@
+# 忽略 IO流 目录下的所有 mp4
+spider/IO流/*.mp4
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven 构建产物
+target/
+build/
+
+# 日志文件
+logs/
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.swp
+*.mp4
+
