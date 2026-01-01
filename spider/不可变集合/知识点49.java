@@ -28,5 +28,7 @@ public class 知识点49 {
             System.out.println(list.get(i));
         }
         System.out.println("..........................");
-
+        for (int i = 0; i < 100; i++) {
+            System.out.println("1");
+        }
     }}

@@ -16,5 +16,8 @@ public class 知识点50 {
         while (iterator.hasNext()) {
             System.out.println(iterator.next());
         }
+        for (int i = 0; i < 1000; i++) {
+            System.out.println("3");
+        }
     }
 }
